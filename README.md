@@ -49,5 +49,8 @@ Open index.html in a web browser.
 
 Navigate through the website using the navigation bar.
 
-# Published Website link
-https://wanyoujun.github.io/Climate-Change-Awareness-Website/
+# Links
+
+Git Repo Link - https://github.com/WanYouJun/Climate-Change-Awareness-Website.git
+
+Published Website Link - https://wanyoujun.github.io/Climate-Change-Awareness-Website/
