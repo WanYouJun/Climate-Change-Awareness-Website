@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informational Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="stylesheets/stylesheet.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <script src="javascript/slow-reveal-animation.js" defer></script>
+    <script src="javascript/countdown.js" defer></script>
+</head>
+
+<body class="d-flex flex-column font">
+    <!--Navigation -->
+    <header class="reveal">
+        <nav class="navbar navbar-expand-lg" style="background-color: #fbf2b8;">
+            <div class="container-fluid my-2">
+                <div class="d-flex align-items-center justify-content-between">
+                    <a class="navbar-brand d-flex align-items-center gap-3" href="index.html">
+                        <img class="img-fluid" style="width: 5%" src="images/10299918.png" alt="Logo">Climate Change
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+                <div class="collapse navbar-collapse mt-2 flex-grow-0" id="navbarSupportedContent">
+                    <ul class="navbar-nav mb-2 mb-lg-0 ">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Others</a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item" href="form.html">Form</a>
+                                </li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="aboutUs.html">About Us</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link d-block" href="informational.html">More Information</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- Website Content -->
+    <main class="flex-shrink-0" style="background-color: #362008">
+        <!-- Carousel -->
+        <div id="carousel" class="carousel slide shadow-lg">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active" data-bs-interval="10000">
+                    <div style="height: 90vh; overflow: hidden;">
+                        <img src="images/pexels-kelly-2969362..._imresizer.jpg" class="h-100 w-100" style="object-fit: cover;" alt="Weather Events">
+                    </div>
+                    <div class="carousel-caption d-none d-md-block text-white">
+                        <a href="#weather-events" class="btn btn-border-0 bg-transparent"><h5 class="text-white">Extreme Weather Events</h5></a>
+                        <p>The World Meteorological Organization (WMO) states that 2024 saw a 15% increase in the frequency of extreme weather events (including hurricanes, heatwaves, and floods) compared to the 2000s average, attributed largely to climate change.</p>
+                    </div>
+                </div>
+                <div class="carousel-item" data-bs-interval="2000">
+                    <div style="height: 90vh; overflow: hidden;">
+                        <img src="images/pexels-pixabay-76969.jpg" class="h-100 w-100" style="object-fit: cover; " alt="Temperature">
+                    </div>
+                    <div class="carousel-caption d-none d-md-block text-white">
+                        <a href="#temperature-rise" class="btn btn-border-0 bg-transparent"><h5 class="text-white">Global Temperature Rise</h5></a>
+                        <p>According to NASA's 2024 report, the global average surface temperature has increased by approximately 1.2°C (2.16°F) since the pre-industrial era (1880-1900), continuing the upward trend due to greenhouse gas emissions.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div style="height: 90vh; overflow: hidden;">
+                        <img src="images/pexels-chrisleboutil..._imresizer.jpg" class="h-100 w-100" style="object-fit: cover;" alt="CO2">
+                    </div>
+                    <div class="carousel-caption d-none d-md-block text-white">
+                        <a href="#co2-concentration" class="btn btn-border-0 bg-transparent"><h5 class="text-white">CO2 Concentration</h5></a>
+                        <p>The Mauna Loa Observatory reported that atmospheric CO2 levels reached an average of 424 ppm in 2024, the highest concentration recorded in human history. This represents an increase of more than 50% since the Industrial Revolution.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+        <!-- Latest Climate Reports -->
+        <div class="container mt-5">
+            <div class="row">
+                <div class="col mt-5 mx-4">
+                    <h1 class="reveal text-white text-center">Latest Climate Reports</h1> 
+                </div>
+            </div>
+        </div>
+        <div class="container mt-4" id="weather-events">
+            <div class="d-flex justify-content-center">
+                <div class="row align-items-center gx-4 gy-4">
+                    <div class="col-lg-4">
+                        <div class="shadow-lg h-100">
+                            <img class="reveal img-fluid rounded-4" src="images/Screenshot_7-8-2025_10527_wmo.int.jpeg" alt="Weather Events Graph"> <!-- Graph taken from WMO State of the Climate 2024-->
+                        </div>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="rounded-4 shadow-lg h-100" style="background-color: #614523;">
+                            <div class="reveal text-white px-4 py-4">
+                                <h2>
+                                    Global Mean Temperature 1850-2024
+                                </h2>
+                                <p class="fs-5 mt-3">
+                                    In 2024, the World Meteorological Organization (WMO) reported a 15% increase in extreme weather events compared to the early 2000s.<br>
+                                    These include more frequent heatwaves, floods, droughts, hurricanes, and wildfires around the world.<br>
+                                    This rise is strongly linked to climate change.<br>
+                                    Warmer global temperatures are making weather patterns more intense and unpredictable, causing heavier rainfall, stronger storms, and longer dry spells.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container mt-5" id="temperature-rise">
+            <div class="d-flex justify-content-center">
+                <div class="row align-items-center gx-4 gy-4">
+                    <div class="col-lg-8">
+                        <div class="rounded-4 shadow-lg h-100" style="background-color: #614523;">
+                            <div class="reveal text-white px-4 py-4">
+                                <h2>
+                                    Global Land-Ocean Temperature 1880-2024
+                                </h2>
+                                <p class="fs-5 mt-3">
+                                    According to NASA, the average global surface temperature in 2024 was about 1.2°C higher than the pre-industrial average (1880-1900).<br>
+                                    This makes recent years among the hottest ever recorded, continuing a clear warming trend.<br>
+                                    This rise is driven mainly by human activities, especially the burning of fossil fuels, which release greenhouse gases like carbon dioxide (CO2) into the atmosphere.<br>
+                                    Even a 1.5°C increase could lead to more severe heatwaves, rising seas, and extreme weather.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="shadow-lg h-100">
+                            <img class="reveal img-fluid rounded-4" src="images/Screenshot_7-8-2025_11134_climate.nasa.gov.jpeg" alt="Temperature Rise Graph"> <!-- Graph taken from NASA Climate Change -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Countdown -->
+        <div class="container mt-5">
+            <div class="row">
+                <div class="col">
+                    <div class="label reveal text-white text-center">
+                        <h1>1.5 °C Global Warming Threshold</h1>
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-4 reveal text-white text-center">
+                <div class="col-3">
+                    <h1 id="years">0</h1>
+                    <p>Year(s)</p>
+                </div>
+                <div class="col-3">
+                    <h1 id="months">00</h1>
+                    <p>Month(s)</p>
+                </div>
+                <div class="col-3">
+                    <h1 id="days">00</h1>
+                    <p>Day(s)</p>
+                </div>
+                <div class="col-3">
+                    <h1 id="hours">00</h1>
+                    <p>Hour(s)</p>
+                </div>
+            </div>
+            <div class="row reveal">
+                <div class="col">
+                    <div class="text-center">
+                        <p class="text-white">
+                            Scientists say that if warming exceeds 1.5 °C, the risk of severe, irreversible climate impacts sharply increases,
+                            such as stronger heatwaves, more intense storms, rising sea levels, biodiversity loss, and widespread disruption to food and water supplies.<br><br>
+                            As of 2024, the world is already around 1.1 - 1.2 °C warmer than pre-industrial levels.<br><br>
+                        </p>
+                        <p class="text-danger">
+                            At the current rate, it means in roughly 5 years' time, around 2030, we would've crossed the 1.5 °C danger line.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container mt-5" id="co2-concentration">
+            <div class="d-flex justify-content-center">
+                <div class="row align-items-center gx-4 gy-4">
+                    <div class="col-lg-4">
+                        <div class="shadow-lg h-100">
+                            <img class="reveal img-fluid rounded-4" src="images/Screenshot_7-8-2025_112626_gml.noaa.gov.jpeg" alt="CO2 Concentration Graph"> <!-- Graph taken from NOAA Global Monitoring Library-->
+                        </div>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="rounded-4 shadow-lg h-100" style="background-color: #614523;">
+                            <div class="reveal text-white px-4 py-4">
+                                <h2>
+                                    Monthly Mean CO2 2020-2025
+                                </h2>
+                                <p class="fs-5 mt-3">
+                                    In 2024, atmospheric carbon dioxide (CO2) levels reached an average of 424 parts per million (ppm), the highest recorded in human history, according to the NOAA Mauna Loa Observatory.<br>
+                                    This marks a 50% increase since the Industrial Revolution. CO2 is the main greenhouse gas driving climate change.<br>
+                                    The more CO2 we emit by burning fossil fuels, the more heat gets trapped in the atmosphere, leading to global warming and climate disruptions.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Singapore's Climate Iniatives-->
+        <div class="container mt-5">
+            <div class="row">
+                <div class="col mt-5 mx-4">
+                    <h1 class="reveal text-white text-center">Singapore's Climate Iniatives</h1> 
+                </div>
+            </div>
+        </div>
+        <div class="container mt-4">
+            <div class="row gx-4 gy-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="card reveal shadow-lg h-100">
+                        <img src="images/pexels-utpal-sarkar-..._imresizer.jpg" class="card-img-top" style="height: 203px; object-fit: cover;" alt="SG Botanic Gardens">
+                        <div class="card-body">
+                            <h5 class="card-title pb-2">
+                                Singapore Green Plan 2030
+                            </h5>
+                            <p class="card-text">
+                                The Singapore Green Plan 2030 was launched in 2021 to guide national sustainability efforts.<br><br>
+                                It focuses on clean energy, reducing waste, greener buildings, and supporting green jobs and youth action.
+                            </p>
+                        </div>
+                        <div class="card-footer d-flex align-items-center justify-content-between">
+                            <a href="https://en.wikipedia.org/wiki/Singapore_Green_Plan_2030" class="btn btn-primary">More Information</a>
+                            <p class="m-0">(Wikipedia)</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="card reveal shadow-lg h-100">
+                        <img src="images/pexels-marcin-jozwia..._imresizer.jpg" class="card-img-top" style="height: 203px; object-fit: cover;" alt="CO2">
+                        <div class="card-body">
+                            <h5 class="card-title pb-2">
+                                Carbon Tax Implementation
+                            </h5>
+                            <p class="card-text">
+                                Singapore introduced a carbon tax in 2019 to reduce industrial emissions.<br><br>
+                                The rate was raised to S$25 per tonne in 2024 and will increase further by 2030.
+                            </p>
+                        </div>
+                        <div class="card-footer d-flex align-items-center justify-content-between">
+                            <a href="https://unfccc.int/about-us/regional-collaboration-centres/the-ciaca/about-carbon-pricing" class="btn btn-primary">More Information</a>
+                            <p class="m-0">(UNFCCC)</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="card reveal shadow-lg h-100">
+                        <img src="images/isr20-3236-tuas_nexus.jpg" class="card-img-top" style="height: 203px; object-fit: cover;" alt="Tuas Nexus"> <!-- Image taken from NEA-->
+                        <div class="card-body">
+                            <h5 class="card-title pb-2">
+                                Tuas Nexus
+                            </h5>
+                            <p class="card-text">
+                                Tuas Nexus is a plant that treats waste and used water at the same site.<br><br>
+                                It will generate its own energy and is expected to cut over 200,000 tonnes of emissions each year.
+                            </p>
+                        </div>
+                        <div class="card-footer d-flex align-items-center justify-content-between">
+                            <a href="https://www.nea.gov.sg/our-services/waste-management/waste-management-infrastructure/integrated-waste-management-facility#:~:text=NEA%E2%80%99s%20IWMF%20and%20PUB%E2%80%99s%20TWRP%2C%20jointly%20known%20as,in%20solid%20waste%20and%20used%20water%20treatment%20processes." class="btn btn-primary">More Information</a>
+                            <p class="m-0">(NEA)</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="card reveal shadow-lg h-100">
+                        <img src="images/pexels-kindelmedia-9..._imresizer.jpg" class="card-img-top" style="height: 203px; object-fit: cover;" alt="EV">
+                        <div class="card-body">
+                            <h5 class="card-title pb-2">
+                                Electric Vehicle (EV) Push
+                            </h5>
+                            <p class="card-text">
+                                Singapore is building more EV charging points and offering incentives for cleaner vehicles.<br><br>
+                                The goal is to phase out petrol and diesel cars by 2040.
+                            </p>
+                        </div>
+                        <div class="card-footer d-flex align-items-center justify-content-between">
+                            <a href="https://en.wikipedia.org/wiki/Climate_change_in_Singapore" class="btn btn-primary">More Information</a>
+                            <p class="m-0">(Wikipedia)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Eco-friendly Living Tips -->
+        <div class="container mt-5">
+            <div class="row">
+                <div class="col mt-5 mx-4">
+                    <h1 class="reveal text-white text-center">Eco-friendly Living Tips</h1> 
+                </div>
+            </div>
+        </div>
+        <div class="container mt-4 mb-5">
+            <div class="d-flx justify-content-center">
+                <div class="row align-items-center gx-4 gy-4">
+                    <div class="col-lg-4">
+                        <!-- Carousel #2-->
+                        <div id="carousel2" class="carousel slide shadow-lg">
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#carousel2" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                                <button type="button" data-bs-target="#carousel2" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                                <button type="button" data-bs-target="#carousel2" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                            </div>
+                            <div class="carousel-inner">
+                                <div class="carousel-item active" data-bs-interval="10000">
+                                    <div style="height: 50vh; overflow: hidden;">
+                                        <img src="images/pexels-sarah-chai-72..._imresizer.jpg" class="rounded-4 h-100 w-100" style="object-fit: cover;" alt="Reusable">
+                                    </div>
+                                    <div class="carousel-caption d-none d-md-block text-white fs-5 pb-0">
+                                        <p>Switch to Reusable Products</p>
+                                    </div>
+                                </div>
+                                <div class="carousel-item" data-bs-interval="2000">
+                                    <div style="height: 50vh; overflow: hidden;">
+                                        <img src="images/pexels-fotios-photos..._imresizer.jpg" class="rounded-4 h-100 w-100" style="object-fit: cover; " alt="Energy">
+                                    </div>
+                                    <div class="carousel-caption d-none d-md-block text-dark fs-5 pb-0">
+                                        <p>Save Energy at Home</p>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div style="height: 50vh; overflow: hidden;">
+                                        <img src="images/pexels-myfoodie-2573..._imresizer.jpg" class="rounded-4 h-100 w-100" style="object-fit: cover;" alt="Transport">
+                                    </div>
+                                    <div class="carousel-caption d-none d-md-block text-white fs-5 pb-0">
+                                        <p>Choose Sustainable Transport</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carousel2" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carousel2" data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="rounded-4 shadow-lg h-100" style="background-color: #614523;">
+                            <div class="reveal text-white px-4 py-4">
+                                <h2>
+                                    Simple Steps for a Greener Future
+                                </h2>
+                                <p class="fs-5 mt-3">
+                                    Making small changes in our daily lives can have a big impact on the planet.<br><br>
+                                    Start by switching to reusable items like water bottles, shopping bags, and coffee cups to reduce single-use plastic waste.<br><br>
+                                    Save energy by turning off lights and unplugging devices when they're not in use, opt for energy-efficient LED bulbs and appliances.<br><br>
+                                    Whenever possible, choose eco-friendly ways to travel such as walking, cycling, carpool, or use public transport to cut down on carbon emissions and help protect our environment.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- Footer -->
+    <footer class="container-fluid d-flex align-items-center justify-content-center mt-auto" style="height: 50px; background-color: #fbf2b8;">© 2025 Climate Change. All rights reserved.</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+
+</html>

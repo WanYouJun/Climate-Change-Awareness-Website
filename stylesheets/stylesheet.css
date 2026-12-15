@@ -1,0 +1,72 @@
+
+/* Stock Images are ALL taken from Pexels */
+/* ALL Image Icons are taken from IconFinder */
+/* Any Images/Icons NOT taken from Pexels/IconFinders will have its attribution on source of Images next to it /*
+
+
+/*Colour Palette
+
+Tussock         #c89047 (golden brown)
+Clinker         #362008 (darkest brown)
+Astra           #fbf2b8 (yellowish white)
+Irish Coffee    #614523 (darker than golden brown)
+
+*/
+
+
+/* Reset + Basic */
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+/* Google Font used */
+.font {
+    font-family: "Figtree", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+
+
+/* Header and Navigation */
+
+header {
+    background-color: #808384;
+}
+
+a:hover {
+    text-shadow: 0 0 5px white;
+}
+
+
+/* Slow Reveal only for Header */
+
+header.reveal {
+    opacity: 0;
+    transition: opacity 0.8s ease-out;
+    transform: none;
+}
+
+header.reveal.active {
+    opacity: 1;
+    transform: none;
+}
+
+
+/* Slow Reveal Animation for rest of the Page */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(15px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
