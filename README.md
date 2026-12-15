@@ -1,5 +1,6 @@
 # Climate-Change-Awareness-Website
-Features
+
+# Features
 
 Home Page: Introduces climate change and explains its major causes and effects.
 
@@ -9,17 +10,19 @@ Feedback Form: Allows visitors to submit feedback through an interactive form wi
 
 About Us Page: Introduces the website's purpose, mission and team.
 
-Technologies Used
 
-HTML5
+# Technologies Used
 
-CSS3
+- HTML5
 
-JavaScript
+- CSS3
 
-Bootstrap 5.3.7
+- JavaScript
 
-Project Structure
+- Bootstrap 5.3.7
+
+  
+# Project Structure
 
 index.html – Home page
 
@@ -33,9 +36,10 @@ stylesheets/ – Custom CSS
 
 javascript/ – JavaScript functionality
 
-images/ – Website images and visual assets
+images/ – Website images
 
-How to Run
+
+# How to Run
 
 Download or clone this repository.
 
@@ -43,4 +47,4 @@ Open the project folder.
 
 Open index.html in a web browser.
 
-Navigate through the website using the navigation menu.
+Navigate through the website using the navigation bar.
